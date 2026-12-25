@@ -36,17 +36,18 @@ syste_files
 ├── public/                            # Publicly available NixOS configuration
 │   ├── system/
 │   │   ├── configuration.nix          # System-wide config
-│   │   ├── hardware-configuration.nix # Machine hardware-specific config
 │   │   └── modules/                   # Reusable NixOS modules
+│   │       ├── desktops.nix           # All desktops and/or window manages
+│   │       └── system_files.nix       # System-wide packages
 │   └── users/
 │       └── primary/
 │           ├── home.nix               # User-specific home-manager config
 │           └── modules/               # User-specific modules
-└── private/                           # Personal information to be kept private
-    ├── personal.nix                   # Your personal information
-    ├── private-packages.nix           # Your private packages
+└── private/                           # Personal information meant to be kept private
+    ├── personal.nix                   # Personal information
+    ├── private-packages.nix           # Private packages
     └── system/
-        └── hardware-configuration.nix
+        └── hardware-configuration.nix # Your hardware configuration file
 ```
 
 ## System Design
