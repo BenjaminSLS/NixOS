@@ -1,6 +1,6 @@
 <div align="center">
 
-# NixOS-Public - Declarative NixOS Configuration
+# NixOS - Declarative NixOS Configuration
 
 ![NixOS](https://img.shields.io/badge/NixOS-Stable-blue)
 ![Flakes](https://img.shields.io/badge/Nix-Flakes-informational)
@@ -42,7 +42,9 @@ syste_files
 │   └── users/
 │       └── primary/
 │           ├── home.nix               # User-specific home-manager config
-│           └── modules/               # User-specific modules
+│           └── modules/
+│               ├── programming.nix    # store all programming related software/services
+│               └── user_packages.nix  # Store all user specific packages
 └── private/                           # Personal information meant to be kept private
     ├── personal.nix                   # Personal information
     ├── private-packages.nix           # Private packages
@@ -85,4 +87,4 @@ Done!
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
-Copyright (c) 2024-2026 Benjamin (Ben) LaShell
+Copyright (c) 2026- Benjamin (Ben) LaShell
