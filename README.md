@@ -71,11 +71,11 @@ I chose DMS and Niri as I like having a more keyboard-oriented approach to my wo
 
 I have enjoyed using NixOS since I rebuilt my first configuration several years ago.  The depth of the system it allows you to create has only provided me with an ever-increasing drive to learn more about operating systems and programming languages as time goes on.
 
-## Installing NixOS-Public
+## Installing NixOS
 
 ### Using NixOS-Build
 
-Download 'build_system.py' [NixOS-Build](https://github.com/BenjaminSLS/NixOS-Build)
+Download 'system_builder.py' [NixOS-Build](https://github.com/BenjaminSLS/NixOS-Build)
 
 Set requested information (All available online in NixOS docs/Linux forums)
 
