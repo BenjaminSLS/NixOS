@@ -20,7 +20,7 @@
 | --- | --- |
 | Operating System | NixOS |
 | Kernel | Linux |
-| Desktop | Niri, DMS |
+| Desktop | Dux-Shell using Niri |
 | Config Management | configuration.nix, Home Manager, Flakes |
 | Programming Languages | [Nix](https://nix.dev/tutorials/nix-language.html) |
 | Development Tools | [Zed](https://zed.dev/), [Helix](https://helix-editor.com/) |
