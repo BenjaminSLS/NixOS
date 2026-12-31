@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ inputs, config, pkgs, ... }:
 
 {
   programs = {
@@ -23,19 +23,17 @@
     niri.enable = true;
   };
 
-  # Gnome DE and GDM.
+  # System services.
   services = {
-    displayManager.cosmic-greeter.enable = true;
-    desktopManager.cosmic.enable = true;
+    displayManager.dux-greeter = {
+      enable = true;
+      compositor.name = "niri";
+    };
   };
 
   environment = {
     systemPackages = with pkgs; [
       xwayland-satellite
-    ];
-
-    cosmic.excludePackages = with pkgs; [
-      # Empty for now.
     ];
   };
 }

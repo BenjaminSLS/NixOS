@@ -55,7 +55,14 @@
   };
 
   programs = {
+    # Steam desktop
     steam.enable = true;
+
+    # Dux files
+    dux-files = {
+      enable = true;
+      systemd.enable = true;
+    };
   };
 
   hardware = {
