@@ -15,7 +15,6 @@
     # Dux-Shell recent pkgs
     dms = {
       url = "github:duxlabs-dev/dux-shell/stable";
-      inputs.nixpkgs.follows = "nixpkgs";      
     };
 
     # Private information pointer to an internal directory.
