@@ -1,10 +1,11 @@
-{ inputs, config, pkgs, ... }:
+{ inputs, config, pkgs, dms, ... }:
 
 {
   programs = {
     # DMS Shell
     dux-shell = {
       enable = true;
+      package = inputs.dms.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
       systemd = {
         enable = true;             # Systemd service for auto-start

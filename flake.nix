@@ -12,6 +12,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Dux-Shell recent pkgs
+    dms = {
+      url = "github:duxlabs-dev/dux-shell/stable";
+      inputs.nixpkgs.follows = "nixpkgs";      
+    };
+
     # Private information pointer to an internal directory.
     private = {
       url = "path:./private";
@@ -19,7 +25,7 @@
     };
   };
 
-  outputs = {self, nixpkgs, nixpkgsUnstable, home-manager, private, ...}@inputs:
+  outputs = {self, nixpkgs, nixpkgsUnstable, home-manager, dms, private, ... }@inputs:
 
   let
     personal = import "${private}/personal.nix";
@@ -27,13 +33,13 @@
     username = personal.username;
     system = "x86_64-linux";
     pkgsUnstable = nixpkgsUnstable.legacyPackages.${system};
-    pkgs = nixpkgs.legacyPackages.${system}; 
+    pkgs = nixpkgs.legacyPackages.${system};
 
   in {    
     nixosConfigurations.${hostname} = nixpkgs.lib.nixosSystem {
       inherit system;
       specialArgs = {
-        inherit pkgsUnstable username hostname private personal;
+        inherit pkgsUnstable username hostname private personal, dms;
       };
       modules = [
         # System configuration.
