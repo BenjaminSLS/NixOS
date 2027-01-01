@@ -25,7 +25,7 @@
     };
   };
 
-  outputs = {self, nixpkgs, nixpkgsUnstable, home-manager, dms, private, ... }@inputs:
+  outputs = { self, nixpkgs, nixpkgsUnstable, home-manager, dms, private, ... }@inputs:
 
   let
     personal = import "${private}/personal.nix";
@@ -39,7 +39,7 @@
     nixosConfigurations.${hostname} = nixpkgs.lib.nixosSystem {
       inherit system;
       specialArgs = {
-        inherit pkgsUnstable username hostname private personal, dms;
+        inherit pkgsUnstable username hostname private personal dms;
       };
       modules = [
         # System configuration.
