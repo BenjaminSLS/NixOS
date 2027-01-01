@@ -1,5 +1,5 @@
 {
-  description = "NixOS-Green - Public NixOS System Flake";
+  description = "NixOS - Public NixOS System Flake";
 
   inputs = {
     # The nixos version(s) I am currently using.
